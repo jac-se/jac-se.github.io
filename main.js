@@ -42,23 +42,7 @@ const productos = [
 ];
 
 // ========== Testimonios predeterminados ==========
-const testimoniosPredeterminados = [
-    {
-        nombre: 'Roberto Sánchez',
-        puesto: 'Contador Público',
-        texto: 'Las herramientas de JACC Software son exactamente lo que necesitaba. Fáciles de usar y muy efectivas para mi trabajo diario.'
-    },
-    {
-        nombre: 'Laura Méndez',
-        puesto: 'Administradora',
-        texto: 'Excelente relación calidad-precio. El software funciona perfectamente y el soporte es muy profesional.'
-    },
-    {
-        nombre: 'Juan Cantero',
-        puesto: 'Diseñador',
-        texto: 'Recomiendo ampliamente JACC Software. Son herramientas prácticas que realmente resuelven problemas del día a día.'
-    }
-];
+const testimoniosPredeterminados = [];
 
 // ========== Variables globales ==========
 let productosFiltrados = [...productos];
