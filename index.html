@@ -56,7 +56,6 @@
                             <li><a href="#productos" class="nav-link" data-i18n="nav.productos">Software SaaS</a></li>
                             <li><a href="electronica.html" class="nav-link" data-i18n="nav.electronica">Electronica</a>
                             </li>
-                            <li><a href="#testimonios" class="nav-link" data-i18n="nav.testimonios">Testimonios</a></li>
                         </ul>
                     </nav>
                     <div class="language-selector">
@@ -209,54 +208,6 @@
                 </div>
             </div>
         </section>
-
-        <!-- Testimonios -->
-        <section id="testimonios" class="testimonios">
-            <div class="container">
-                <div class="testimonios-header">
-                    <h2 class="section-title" data-i18n="testimonios.title">Lo que dicen
-                        nuestros clientes</h2>
-                    <button class="btn btn-primary" id="btn-agregar-testimonio" data-i18n="testimonios.agregar">Agregar
-                        tu testimonio</button>
-                </div>
-                <div class="testimonios-grid">
-                    <div class="testimonio-card">
-                        <p class="testimonio-texto">
-                            "Las herramientas de JACC Software son exactamente lo que
-                            necesitaba.
-                            Fáciles de usar y muy efectivas para mi trabajo diario."
-                        </p>
-                        <div class="testimonio-autor">
-                            <strong>Roberto Sánchez</strong>
-                            <span>Contador Público</span>
-                        </div>
-                    </div>
-
-                    <div class="testimonio-card">
-                        <p class="testimonio-texto">
-                            "Excelente relación calidad-precio. El software funciona
-                            perfectamente
-                            y el soporte es muy profesional."
-                        </p>
-                        <div class="testimonio-autor">
-                            <strong>Laura Méndez</strong>
-                            <span>Administradora</span>
-                        </div>
-                    </div>
-
-                    <div class="testimonio-card">
-                        <p class="testimonio-texto">
-                            "Recomiendo ampliamente JACC Software. Son herramientas prácticas
-                            que realmente resuelven problemas del día a día."
-                        </p>
-                        <div class="testimonio-autor">
-                            <strong>Jesús Arturo Cisneros Cantero</strong>
-                            <span>Desarrollador</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
     </main>
 
     <!-- Footer -->
@@ -309,36 +260,6 @@
             <button class="modal-close" id="modal-close">&times;</button>
             <div id="modal-body">
                 <!-- Contenido del modal se genera dinámicamente -->
-            </div>
-        </div>
-    </div>
-
-    <!-- Modal de agregar testimonio -->
-    <div id="modal-testimonio" class="modal">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-testimonio-close">&times;</button>
-            <div id="modal-testimonio-body">
-                <h2 class="modal-producto-nombre">Comparte tu experiencia</h2>
-                <form id="form-testimonio" class="contacto-form">
-                    <div class="form-group">
-                        <label for="testimonio-nombre" class="form-label">Tu nombre</label>
-                        <input type="text" id="testimonio-nombre" class="form-input" placeholder="Ej: Juan Pérez"
-                            required>
-                    </div>
-                    <div class="form-group">
-                        <label for="testimonio-puesto" class="form-label">Tu puesto o
-                            profesión</label>
-                        <input type="text" id="testimonio-puesto" class="form-input" placeholder="Ej: Diseñador Gráfico"
-                            required>
-                    </div>
-                    <div class="form-group">
-                        <label for="testimonio-texto" class="form-label">Tu testimonio</label>
-                        <textarea id="testimonio-texto" class="form-textarea"
-                            placeholder="Cuéntanos tu experiencia con nuestros productos..." rows="5"
-                            required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Enviar testimonio</button>
-                </form>
             </div>
         </div>
     </div>
@@ -418,7 +339,7 @@
     <!-- Scripts -->
     <script src="js/i18n.js"></script>
     <script src="js/analytics.js"></script>
-    <script src="main.js?v=3"></script>
+    <script src="main.js?v=4"></script>
     <script>
         // Inicializar i18n al cargar
         document.addEventListener('DOMContentLoaded', function () {
