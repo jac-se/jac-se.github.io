@@ -8,6 +8,20 @@
 
 // ========== Datos de productos ==========
 const productos = [
+    {
+        id: 'jaccdocs',
+        nombre: 'JACCDocs',
+        descripcion: 'Censura datos sensibles en tus PDF desde tu equipo, sin subirlos a internet. Gratis hasta 40 documentos al mes para uso personal.',
+        categoria: 'Escritorio',
+        precio: 0,
+        moneda: 'MXN',
+        esGratis: true,
+        tieneDemo: false,
+        urlCompra: null,
+        urlDemo: 'https://apps.microsoft.com/store/detail/9MZ4R44JM54J',
+        estado: 'Gratis',
+        esBeta: false
+    },
 
     {
         id: 'notes',
