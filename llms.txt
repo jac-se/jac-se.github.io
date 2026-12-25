@@ -10,7 +10,7 @@
 - [Aviso de privacidad](https://jacc-software.com/aviso-privacidad.html) · [Privacy policy](https://jacc-software.com/privacy-policy.html)
 
 ## Products
-- JACCDocs (Windows, free up to 40 docs/month): redacts sensitive data in PDFs locally, without uploading files. https://apps.microsoft.com/store/detail/9MZ4R44JM54J
+- JACCDocs – Redactor Seguro de PDF (Windows, free up to 40 docs/month): redacts sensitive data in PDFs locally, without uploading files. https://apps.microsoft.com/store/detail/9MZ4R44JM54J
 - JACC Notes (Android, free): quick notes with cloud sync, tags and search. https://play.google.com/store/apps/details?id=cisneros.nota
 - Memorama Salud JACC (Android, free, offline): educational memory game with letters, words and operations. https://play.google.com/store/apps/details?id=cisneros.memoramasaludjacc
 
