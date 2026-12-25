@@ -1,121 +1,95 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Cursos de programación - JACC Software | Udemy y YouTube">
-    <title>Cursos de Programación - JACC Software</title>
-    <link rel="canonical" href="https://jac-se.github.io/cursos.html">
-    <link rel="stylesheet" href="cursos.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprende conmigo: cursos de Microsoft Office y programación | JACC Software</title>
+<meta name="description" content="Cursos en Udemy y videos en YouTube de Jesús Arturo Cisneros Cantero. Empieza con Microsoft Office para principiantes.">
+<meta name="author" content="Jesús Arturo Cisneros Cantero">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://jac-se.github.io/cursos.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JACC Software">
+<meta property="og:title" content="Aprende conmigo: cursos de Microsoft Office y programación | JACC Software">
+<meta property="og:description" content="Cursos en Udemy y videos en YouTube de Jesús Arturo Cisneros Cantero. Empieza con Microsoft Office para principiantes.">
+<meta property="og:url" content="https://jac-se.github.io/cursos.html">
+<meta property="og:image" content="https://jac-se.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var d=document.documentElement;d.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var a=JSON.parse(localStorage.getItem('a11y')||'{}');if(a.size)d.dataset.size=a.size;if(a.contrast)d.dataset.contrast='high';if(a.motion)d.dataset.motion='reduce'}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Course","name":"Introducción a Microsoft Office: Guía para Principiantes","description":"Introducción a Office 365: primeros pasos y aplicaciones clave.","url":"https://www.udemy.com/course/introduccion-a-microsoft-office-guia-para-principiantes/","inLanguage":"es","provider":{"@type":"Organization","name":"Udemy","sameAs":"https://www.udemy.com"},"instructor":{"@type":"Person","name":"Jesús Arturo Cisneros Cantero","url":"https://jac-se.github.io/"}},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"JACC Software","item":"https://jac-se.github.io/"},{"@type":"ListItem","position":2,"name":"Aprende conmigo","item":"https://jac-se.github.io/cursos.html"}]}
+]}
+</script>
 </head>
-
 <body>
-    <!-- Header -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">JACC Cursos</div>
-                <nav class="nav">
-                    <ul class="nav-list">
-                        <li><a href="index.html" class="nav-link">← Volver al inicio</a></li>
-                        <li><a href="#catalogo" class="nav-link">Catálogo</a></li>
-                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
-                    </ul>
-                </nav>
-            </div>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="JACC Software"><span class="brand-mark" aria-hidden="true">J</span>JACC Software</a>
+    <div class="tools">
+      <a class="btn btn-ghost btn-sm" href="./">← Inicio</a>
+      <div class="a11y-wrap">
+        <button class="icon-btn a11y-btn" id="a11y-btn" type="button" aria-label="Accesibilidad" aria-expanded="false" aria-controls="a11y-panel"><b aria-hidden="true">Aa</b></button>
+        <div class="a11y-panel" id="a11y-panel" role="group" aria-label="Accesibilidad" hidden>
+          <p class="a11y-title">Tamaño del texto</p>
+          <div class="a11y-sizes">
+            <button type="button" data-size="" aria-pressed="true" style="font-size:.9rem">A<span class="sr"> Normal</span></button>
+            <button type="button" data-size="l" aria-pressed="false" style="font-size:1.15rem">A<span class="sr"> Grande</span></button>
+            <button type="button" data-size="xl" aria-pressed="false" style="font-size:1.45rem">A<span class="sr"> Muy grande</span></button>
+          </div>
+          <button type="button" class="a11y-opt" id="a11y-contrast" aria-pressed="false">Alto contraste</button>
+          <button type="button" class="a11y-opt" id="a11y-motion" aria-pressed="false">Reducir animaciones</button>
+          <button type="button" class="a11y-reset" id="a11y-reset">Restablecer</button>
         </div>
-    </header>
-
-    <main>
-        <!-- Hero -->
-        <section class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="hero-title">Aprende Programación con Nuestros Cursos</h1>
-                    <p class="hero-subtitle">Cursos gratuitos y de pago en Udemy y YouTube. Desde lo básico hasta temas
-                        avanzados.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Catálogo -->
-        <section id="catalogo" class="catalogo">
-            <div class="container">
-                <h2 class="section-title">Catálogo de Cursos</h2>
-
-                <!-- Filtros -->
-                <div class="filtros">
-                    <div class="filtro-categoria">
-                        <label for="filtro-categoria" class="filtro-label">Plataforma:</label>
-                        <select id="filtro-categoria" class="select-filtro">
-                            <option value="todos">Todas</option>
-                            <option value="Udemy">Udemy</option>
-                            <option value="YouTube">YouTube</option>
-                        </select>
-                    </div>
-                </div>
-
-                <!-- Grid de cursos -->
-                <div id="cursos-grid" class="productos-grid">
-                    <!-- Los cursos se generarán dinámicamente -->
-                </div>
-
-                <!-- Mensaje sin resultados -->
-                <div id="no-resultados" class="no-resultados" style="display: none;">
-                    <p>No se encontraron cursos que coincidan con tu búsqueda.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contacto -->
-        <section id="contacto" class="contacto">
-            <div class="container">
-                <h2 class="section-title">Información de Contacto</h2>
-                <div class="contacto-info">
-                    <div class="contacto-item">
-                        <span class="contacto-icon">📧</span>
-                        <div>
-                            <h3>Email</h3>
-                            <a href="mailto:jesus.cisneros@outlook.com">jesus.cisneros@outlook.com</a>
-                        </div>
-                    </div>
-                    <div class="contacto-item">
-                        <span class="contacto-icon">💬</span>
-                        <div>
-                            <h3>WhatsApp</h3>
-                            <p>Contáctanos para consultas sobre cursos</p>
-                        </div>
-                    </div>
-                    <div class="contacto-item">
-                        <span class="contacto-icon">🎓</span>
-                        <div>
-                            <h3>Aprende con nosotros</h3>
-                            <p>Cursos actualizados regularmente</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p class="footer-copyright">© 2025 JACC Software. Todos los derechos reservados.</p>
-                <div class="footer-links">
-                    <a href="index.html" class="footer-link">Volver al sitio principal</a>
-                    <a href="mailto:jesus.cisneros@outlook.com" class="footer-link">Contacto</a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="cursos.js"></script>
+      </div>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar tema">🌙</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+<section class="hero" style="padding-bottom:24px">
+  <div class="wrap">
+    <span class="eyebrow">● Cursos y videos</span>
+    <h1>Aprende conmigo</h1>
+    <p class="lead">Cursos en Udemy y videos en YouTube, explicados paso a paso. Empieza con Microsoft Office para principiantes.</p>
+  </div>
+</section>
+<section style="padding-top:24px">
+  <div class="wrap">
+    <div class="grid">
+      <article class="card">
+        <div class="ico" aria-hidden="true">💻</div>
+        <div class="tags"><span class="tag">Udemy</span><span class="tag free">Gratis</span></div>
+        <h3>Introducción a Microsoft Office: Guía para Principiantes</h3>
+        <p>Introducción a Office 365: primeros pasos y aplicaciones clave.</p>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://www.udemy.com/course/introduccion-a-microsoft-office-guia-para-principiantes/?referralCode=F092D42BCFD0D2AC2C2D" target="_blank" rel="noopener">Ver curso en Udemy</a></div>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">▶️</div>
+        <div class="tags"><span class="tag">YouTube</span></div>
+        <h3>Canal de YouTube</h3>
+        <p>Videos y tutoriales sobre software y programación.</p>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://www.youtube.com/@jesusarturocisneroscantero" target="_blank" rel="noopener">Ir al canal</a></div>
+      </article>
+    </div>
+    <p style="margin-top:32px;color:var(--muted)">¿Quieres una asesoría personalizada en programación, matemáticas o inglés? <a class="arrow" href="https://wa.me/525513880510?text=Hola%2C%20me%20interesa%20una%20asesor%C3%ADa." target="_blank" rel="noopener">Escríbeme por WhatsApp →</a></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <p>© 2026 JACC Software. Todos los derechos reservados.</p>
+    <nav aria-label="Footer"><a href="aviso-privacidad.html">Aviso de privacidad</a></nav>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
 </body>
-
 </html>
