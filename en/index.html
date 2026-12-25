@@ -28,7 +28,7 @@
 <meta name="twitter:title" content="JACC Software | JACCDocs, apps and custom software by Jesús Arturo Cisneros Cantero">
 <meta name="twitter:description" content="JACC Software brings together the products of Jesús Arturo Cisneros Cantero: JACCDocs (offline PDF redaction), JACC Notes (Android), custom software development, AI-powered APIs, tech support and courses. Mexico · EN/ES.">
 <meta name="twitter:image" content="https://jacc-software.com/assets/og-image.png">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<script>try{var d=document.documentElement;d.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');var a=JSON.parse(localStorage.getItem('a11y')||'{}');if(a.size)d.dataset.size=a.size;if(a.contrast)d.dataset.contrast='high';if(a.motion)d.dataset.motion='reduce'}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -364,6 +364,20 @@
       <div class="lang" role="group" aria-label="Language">
         <a href="../" hreflang="es" lang="es" >ES</a>
         <a href="./" hreflang="en" lang="en" aria-current="true">EN</a>
+      </div>
+      <div class="a11y-wrap">
+        <button class="icon-btn a11y-btn" id="a11y-btn" type="button" aria-label="Accessibility" aria-expanded="false" aria-controls="a11y-panel"><b aria-hidden="true">Aa</b></button>
+        <div class="a11y-panel" id="a11y-panel" role="group" aria-label="Accessibility" hidden>
+          <p class="a11y-title">Text size</p>
+          <div class="a11y-sizes">
+            <button type="button" data-size="" aria-pressed="true" style="font-size:.9rem">A<span class="sr"> Normal</span></button>
+            <button type="button" data-size="l" aria-pressed="false" style="font-size:1.15rem">A<span class="sr"> Large</span></button>
+            <button type="button" data-size="xl" aria-pressed="false" style="font-size:1.45rem">A<span class="sr"> Extra large</span></button>
+          </div>
+          <button type="button" class="a11y-opt" id="a11y-contrast" aria-pressed="false">High contrast</button>
+          <button type="button" class="a11y-opt" id="a11y-motion" aria-pressed="false">Reduce animations</button>
+          <button type="button" class="a11y-reset" id="a11y-reset">Reset</button>
+        </div>
       </div>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
       <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">☰</button>
