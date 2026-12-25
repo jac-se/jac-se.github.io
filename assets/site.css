@@ -264,3 +264,5 @@ html[data-motion="reduce"] .reveal { opacity: 1; transform: none; }
 .pro-side .card { box-shadow: none; }
 @media (max-width: 860px) { .pro-box { grid-template-columns: 1fr; padding: 24px; } }
 html[data-contrast="high"] .pro-box { border-width: 2px; background: var(--surface); }
+
+.pro-kicker { font-size: .85rem; font-weight: 700; color: var(--brand); text-transform: uppercase; letter-spacing: .04em; margin-bottom: 6px; }
