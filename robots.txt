@@ -21,4 +21,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://jacc-software.com/sitemap.xml
+Sitemap: https://jac-se.github.io/sitemap.xml

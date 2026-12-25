@@ -7,6 +7,9 @@ const GA_MEASUREMENT_ID = 'G-XXXXXXXXXX'; // REEMPLAZAR con tu Measurement ID re
 
 // ========== Inicializar Google Analytics ==========
 function initGoogleAnalytics() {
+    // Sin ID real de Analytics no se carga nada ni se muestra el banner
+    if (GA_MEASUREMENT_ID.indexOf('XXXX') !== -1) return;
+
     // Verificar si el usuario ya dio consentimiento
     const cookieConsent = localStorage.getItem('cookieConsent');
 

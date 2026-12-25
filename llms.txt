@@ -4,10 +4,10 @@
 > JACC Software es la marca de Jesús Arturo Cisneros Cantero, desarrollador de software independiente en México. Reúne sus apps, desarrollo a medida, APIs con IA, soporte técnico, y cursos. Sitio bilingüe (español / inglés).
 
 ## Main pages
-- [Home (Español)](https://jacc-software.com/): productos, servicios, preguntas frecuentes y contacto.
-- [Home (English)](https://jacc-software.com/en/): products, services, FAQ and contact.
-- [Cursos](https://jacc-software.com/cursos.html): cursos en Udemy y YouTube (español).
-- [Aviso de privacidad](https://jacc-software.com/aviso-privacidad.html) · [Privacy policy](https://jacc-software.com/privacy-policy.html)
+- [Home (Español)](https://jac-se.github.io/): productos, servicios, preguntas frecuentes y contacto.
+- [Home (English)](https://jac-se.github.io/en/): products, services, FAQ and contact.
+- [Cursos](https://jac-se.github.io/cursos.html): cursos en Udemy y YouTube (español).
+- [Aviso de privacidad](https://jac-se.github.io/aviso-privacidad.html) · [Privacy policy](https://jac-se.github.io/privacy-policy.html)
 
 ## Products
 - JACCDocs – Redactor Seguro de PDF (Windows, free up to 40 docs/month): redacts sensitive data in PDFs locally, without uploading files. https://apps.microsoft.com/store/detail/9MZ4R44JM54J

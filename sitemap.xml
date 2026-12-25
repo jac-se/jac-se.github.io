@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://jacc-software.com/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://jacc-software.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jacc-software.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jacc-software.com/"/>
+    <loc>https://jac-se.github.io/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jac-se.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jac-se.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jac-se.github.io/"/>
     <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://jacc-software.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://jacc-software.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://jacc-software.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://jacc-software.com/"/>
+    <loc>https://jac-se.github.io/en/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://jac-se.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jac-se.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jac-se.github.io/"/>
     <lastmod>2026-12-24</lastmod>
     <priority>1.0</priority>
   </url>
-  <url><loc>https://jacc-software.com/cursos.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://jac-se.github.io/cursos.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
 </urlset>
