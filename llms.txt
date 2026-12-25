@@ -19,6 +19,11 @@
 - Udemy instructor: https://www.udemy.com/user/03633d0d-e02c-4e8f-8d5b-ade1d352ca0a/
 - YouTube: https://www.youtube.com/@jesusarturocisneroscantero
 
+## Audience, invoicing and availability
+- JACCDocs is aimed at law firms, judges and court staff, and anyone who must redact sensitive data in PDFs locally.
+- The author is a sole proprietor in Mexico (persona física con actividad empresarial) and can issue CFDI tax invoices when required.
+- Apps are distributed via Microsoft Store and Google Play and may be available in other countries depending on each store.
+
 ## Services
 - Custom software development: Java, Visual Basic .NET, PHP (CodeIgniter 4); desktop, web, embedded, Bash; monoliths or microservices.
 - RESTful APIs and AI integration / automation.

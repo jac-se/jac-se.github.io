@@ -247,3 +247,20 @@ html[data-contrast="high"] :focus-visible { outline: 4px solid var(--brand); out
 /* Reducir animaciones (opción manual) */
 html[data-motion="reduce"] *, html[data-motion="reduce"] *::before, html[data-motion="reduce"] *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 html[data-motion="reduce"] .reveal { opacity: 1; transform: none; }
+
+/* Sección para despachos y juzgados */
+.pro { padding-bottom: 0; }
+.pro-box {
+    display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: start; padding: 40px;
+    border-radius: 24px; border: 1px solid var(--line); box-shadow: var(--shadow);
+    background: linear-gradient(135deg, var(--glow), transparent 60%), var(--surface);
+}
+.pro-box h2 { font-size: clamp(1.5rem, 3vw, 2.1rem); letter-spacing: -.025em; line-height: 1.15; }
+.pro-sub { margin-top: 12px; color: var(--muted); }
+.checks { list-style: none; margin: 20px 0 24px; display: grid; gap: 12px; }
+.checks li { position: relative; padding-left: 30px; color: var(--text); }
+.checks li::before { content: "✓"; position: absolute; left: 0; top: 1px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: .75rem; font-weight: 800; background: var(--brand); color: var(--brand-ink); }
+.pro-side { display: grid; gap: 14px; }
+.pro-side .card { box-shadow: none; }
+@media (max-width: 860px) { .pro-box { grid-template-columns: 1fr; padding: 24px; } }
+html[data-contrast="high"] .pro-box { border-width: 2px; background: var(--surface); }
