@@ -1,351 +1,493 @@
-﻿<!DOCTYPE html>
-<html lang="es_MX">
-
+<!DOCTYPE html>
+<html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Meta Tags SEO -->
-    <meta name="description"
-        content="JACC Software - Desarrollo de software profesional en Java, Visual Basic .NET, PHP CodeIgniter 4. Aplicaciones web, escritorio, embebidas, microservicios, APIs con IA. Soporte técnico y asesorías en programación.">
-    <meta name="keywords"
-        content="desarrollo software, Java, Visual Basic .NET, PHP, CodeIgniter 4, aplicaciones web, microservicios, monolitos, APIs IA, bash, aplicaciones embebidas, soporte técnico, asesorías programación, JACC Software, Jesús Arturo Cisneros Cantero">
-    <meta name="author" content="Jesús Arturo Cisneros Cantero">
-    <meta name="robots" content="index, follow">
-    <meta name="language" content="Spanish">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://jacc-software.com/">
-    <meta property="og:title" content="JACC Software - Desarrollo de Software Profesional">
-    <meta property="og:description"
-        content="Desarrollo de aplicaciones en Java, VB.NET, PHP CodeIgniter 4. Microservicios, APIs con IA, soporte técnico y asesorías.">
-    <meta property="og:image" content="https://jacc-software.com/og-image.jpg">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://jacc-software.com/">
-    <meta property="twitter:title" content="JACC Software - Desarrollo de Software Profesional">
-    <meta property="twitter:description"
-        content="Desarrollo de aplicaciones en Java, VB.NET, PHP CodeIgniter 4. Microservicios, APIs con IA, soporte técnico y asesorías.">
-    <meta property="twitter:image" content="https://jacc-software.com/twitter-image.jpg">
-
-    <title>JACC Software - Desarrollo de Software Profesional | Java, VB.NET, PHP, Microservicios</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JACC Software | Software, apps y desarrollo a medida por Jesús Arturo Cisneros Cantero</title>
+<meta name="description" content="JACC Software reúne los productos de Jesús Arturo Cisneros Cantero: JACCDocs (censura de PDF sin internet), JACC Notes (Android), desarrollo de software a medida, APIs con IA, soporte técnico y cursos. México · ES/EN.">
+<meta name="keywords" content="Jesús Arturo Cisneros Cantero, JACC Software, desarrollo de software a medida, censurar PDF, JACCDocs, JACC Notes, APIs con IA, Java, VB.NET, PHP CodeIgniter 4, soporte técnico, México">
+<meta name="author" content="Jesús Arturo Cisneros Cantero">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#4f46e5">
+<link rel="canonical" href="https://jacc-software.com/">
+<link rel="alternate" hreflang="es" href="https://jacc-software.com/">
+<link rel="alternate" hreflang="en" href="https://jacc-software.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://jacc-software.com/">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="JACC Software">
+<meta property="og:locale" content="es_MX">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://jacc-software.com/">
+<meta property="og:title" content="JACC Software | Software, apps y desarrollo a medida por Jesús Arturo Cisneros Cantero">
+<meta property="og:description" content="JACC Software reúne los productos de Jesús Arturo Cisneros Cantero: JACCDocs (censura de PDF sin internet), JACC Notes (Android), desarrollo de software a medida, APIs con IA, soporte técnico y cursos. México · ES/EN.">
+<meta property="og:image" content="https://jacc-software.com/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="JACC Software | Software, apps y desarrollo a medida por Jesús Arturo Cisneros Cantero">
+<meta name="twitter:description" content="JACC Software reúne los productos de Jesús Arturo Cisneros Cantero: JACCDocs (censura de PDF sin internet), JACC Notes (Android), desarrollo de software a medida, APIs con IA, soporte técnico y cursos. México · ES/EN.">
+<meta name="twitter:image" content="https://jacc-software.com/assets/og-image.png">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://jacc-software.com/#person",
+      "name": "Jesús Arturo Cisneros Cantero",
+      "alternateName": "Jesús Cisneros",
+      "jobTitle": "Desarrollador de software",
+      "url": "https://jacc-software.com/",
+      "email": "jesus.cisneros@outlook.com",
+      "telephone": "+525513880510",
+      "nationality": "MX",
+      "knowsLanguage": [
+        "es",
+        "en"
+      ],
+      "knowsAbout": [
+        "Java",
+        "Visual Basic .NET",
+        "PHP",
+        "CodeIgniter 4",
+        "REST APIs",
+        "Artificial intelligence integration",
+        "Microservices"
+      ],
+      "sameAs": [
+        "https://portafolio-three-lac.vercel.app/",
+        "https://www.udemy.com/user/03633d0d-e02c-4e8f-8d5b-ade1d352ca0a/",
+        "https://www.youtube.com/@jesusarturocisneroscantero"
+      ],
+      "worksFor": {
+        "@id": "https://jacc-software.com/#org"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad Autónoma de la Ciudad de México"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://jacc-software.com/#org",
+      "name": "JACC Software",
+      "url": "https://jacc-software.com/",
+      "founder": {
+        "@id": "https://jacc-software.com/#person"
+      },
+      "email": "jesus.cisneros@outlook.com",
+      "telephone": "+525513880510",
+      "areaServed": [
+        "MX",
+        "US",
+        "ES"
+      ],
+      "availableLanguage": [
+        "es",
+        "en"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "telephone": "+525513880510",
+        "email": "jesus.cisneros@outlook.com",
+        "availableLanguage": [
+          "Spanish",
+          "English"
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://jacc-software.com/#website",
+      "url": "https://jacc-software.com/",
+      "name": "JACC Software",
+      "publisher": {
+        "@id": "https://jacc-software.com/#org"
+      },
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://jacc-software.com/#webpage",
+      "url": "https://jacc-software.com/",
+      "name": "JACC Software | Software, apps y desarrollo a medida por Jesús Arturo Cisneros Cantero",
+      "description": "JACC Software reúne los productos de Jesús Arturo Cisneros Cantero: JACCDocs (censura de PDF sin internet), JACC Notes (Android), desarrollo de software a medida, APIs con IA, soporte técnico y cursos. México · ES/EN.",
+      "inLanguage": "es",
+      "isPartOf": {
+        "@id": "https://jacc-software.com/#website"
+      },
+      "about": {
+        "@id": "https://jacc-software.com/#org"
+      },
+      "author": {
+        "@id": "https://jacc-software.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://jacc-software.com/#jaccdocs",
+      "name": "JACCDocs",
+      "description": "Censura datos sensibles en tus PDF directamente en tu equipo, sin subir los archivos a internet. Gratis hasta 40 documentos al mes para uso personal.",
+      "operatingSystem": "Windows",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://apps.microsoft.com/detail/9mz4r44jm54j",
+      "author": {
+        "@id": "https://jacc-software.com/#person"
+      },
+      "publisher": {
+        "@id": "https://jacc-software.com/#org"
+      },
+      "inLanguage": [
+        "es",
+        "en"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MXN",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://jacc-software.com/#jaccnotes",
+      "name": "JACC Notes",
+      "description": "Toma notas rápidas con sincronización en la nube. Organiza tus ideas con etiquetas y búsqueda inteligente.",
+      "operatingSystem": "Android",
+      "applicationCategory": "ProductivityApplication",
+      "url": "https://play.google.com/store/apps/details?id=cisneros.nota",
+      "author": {
+        "@id": "https://jacc-software.com/#person"
+      },
+      "publisher": {
+        "@id": "https://jacc-software.com/#org"
+      },
+      "inLanguage": [
+        "es"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MXN",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://jacc-software.com/#memorama",
+      "name": "Memorama Salud JACC",
+      "description": "Aprende jugando al clásico memorama, con barajas de letras, palabras y operaciones, dificultad por edades, temporizador opcional y reporte de logros. Funciona sin internet y no recopila datos.",
+      "operatingSystem": "Android",
+      "applicationCategory": "EducationalApplication",
+      "url": "https://play.google.com/store/apps/details?id=cisneros.memoramasaludjacc",
+      "author": {
+        "@id": "https://jacc-software.com/#person"
+      },
+      "publisher": {
+        "@id": "https://jacc-software.com/#org"
+      },
+      "inLanguage": [
+        "es"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MXN",
+        "availability": "https://schema.org/InStock"
+      }
+    },
+    {
+      "@type": "Course",
+      "@id": "https://jacc-software.com/#curso-office",
+      "name": "Introducción a Microsoft Office: Guía para Principiantes",
+      "description": "Introducción a Office 365: primeros pasos y aplicaciones clave.",
+      "url": "https://www.udemy.com/course/introduccion-a-microsoft-office-guia-para-principiantes/",
+      "inLanguage": "es",
+      "provider": {
+        "@type": "Organization",
+        "name": "Udemy",
+        "sameAs": "https://www.udemy.com"
+      },
+      "instructor": {
+        "@id": "https://jacc-software.com/#person"
+      }
+    },
+    {
+      "@type": "Thesis",
+      "@id": "https://jacc-software.com/#tesis",
+      "name": "Portal Web del Colegio de Ciencia y Tecnología",
+      "author": [
+        {
+          "@id": "https://jacc-software.com/#person"
+        },
+        {
+          "@type": "Person",
+          "name": "Carlos Alfredo Haro Sario"
+        }
+      ],
+      "inSupportOf": "Licenciatura",
+      "datePublished": "2023-11",
+      "url": "https://www.repositorioinstitucionaluacm.mx/jspui/handle/123456789/2757",
+      "inLanguage": "es",
+      "publisher": {
+        "@type": "CollegeOrUniversity",
+        "name": "Universidad Autónoma de la Ciudad de México"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://jacc-software.com/#services",
+      "name": "JACC Software",
+      "provider": {
+        "@id": "https://jacc-software.com/#person"
+      },
+      "url": "https://jacc-software.com/#servicios",
+      "areaServed": "Worldwide",
+      "availableLanguage": [
+        "es",
+        "en"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Desarrollo de software a medida",
+              "description": "Aplicaciones de escritorio, web y embebidas, y scripts Bash. Arquitectura monolítica o microservicios según lo que tu proyecto necesite."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "APIs e integración con IA",
+              "description": "APIs RESTful y automatización inteligente conectando tu negocio con servicios de inteligencia artificial."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Soporte técnico",
+              "description": "Formateo de equipos, instalación de software, configuración de impresoras y escáneres."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Asesorías personalizadas",
+              "description": "Clases y asesoría en programación, matemáticas e inglés, a tu ritmo."
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://jacc-software.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Quién está detrás de JACC Software?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jesús Arturo Cisneros Cantero, desarrollador de software independiente en México. JACC Software es la marca bajo la que publica sus aplicaciones y ofrece sus servicios."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿JACCDocs sube mis PDF a internet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. JACCDocs censura los datos sensibles de tus PDF directamente en tu equipo con Windows, sin subir los archivos a ningún servidor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es gratis JACCDocs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, es gratuito para uso personal hasta 40 documentos al mes. Se obtiene en Microsoft Store."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tipo de software desarrollas a medida?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Aplicaciones de escritorio, web y embebidas en Java, Visual Basic .NET y PHP con CodeIgniter 4, además de APIs RESTful e integraciones con IA."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Atiendes en inglés?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Puedes contactarme en español o en inglés y trabajar con clientes de cualquier país."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo pido una cotización?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escríbeme por WhatsApp o correo contando brevemente qué necesitas. Respondo directamente, sin intermediarios."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
-
 <body>
-    <!-- Header fijo con navegación -->
-    <header class="header">
-        <div class="container">
-            <div class="header-content">
-                <div class="logo">JACC Software</div>
-                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Abrir menú">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-                <div class="header-right" id="header-nav">
-                    <nav class="nav">
-                        <ul class="nav-list">
-                            <li><a href="#inicio" class="nav-link" data-i18n="nav.inicio">Inicio</a></li>
-                            <li><a href="#servicios" class="nav-link" data-i18n="nav.servicios">Servicios</a></li>
-                            <li><a href="#productos" class="nav-link" data-i18n="nav.productos">Software SaaS</a></li>
-                            <li><a href="electronica.html" class="nav-link" data-i18n="nav.electronica">Electronica</a>
-                            </li>
-                        </ul>
-                    </nav>
-                    <div class="language-selector">
-                        <button id="lang-es" class="lang-btn active">ES</button>
-                        <button id="lang-en" class="lang-btn">EN</button>
-                    </div>
-                    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
-                        <span class="theme-icon">🌙</span>
-                    </button>
-                </div>
-            </div>
-        </div>
-    </header>
-
-    <main>
-        <!-- Hero -->
-        <section id="inicio" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <h1 class="hero-title" data-i18n="hero.title">Software, Servicios Profesionales y Productos
-                        Electronica</h1>
-                    <p class="hero-subtitle" data-i18n="hero.subtitle">Ofrecemos tres soluciones para tu negocio:
-                        Software como Servicio (SaaS), Desarrollo y Consultoría Profesional, y Venta de Componentes
-                        Electronicos. Todo lo que necesitas en un solo lugar
-                        .NET, PHP CodeIgniter 4. Desde aplicaciones web y escritorio hasta microservicios con IA.
-                        Descubre nuestro catálogo de herramientas listas para usar.</p>
-                    <div class="hero-buttons">
-                        <a href="#productos" class="btn btn-primary btn-large" data-i18n="hero.cta1">Ver Productos</a>
-                        <a href="#servicios" class="btn btn-secondary btn-large" data-i18n="hero.cta2">Ver Servicios</a>
-                        <a href="electronica.html" class="btn btn-outline btn-large" data-i18n="hero.cta3">Ver Electronica</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Servicios -->
-        <section id="servicios" class="servicios">
-            <div class="container">
-                <h2 class="section-title" data-i18n="servicios.title">Nuestros Servicios</h2>
-                <p class="servicios-intro" data-i18n="servicios.intro">Además de nuestros productos, ofrecemos servicios
-                    profesionales de desarrollo y consultoría</p>
-                <div class="servicios-grid">
-                    <div class="servicio-card">
-                        <div class="servicio-icon">💻</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.desarrollo.titulo">Desarrollo de Software
-                            Profesional</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.desarrollo.desc">Desarrollo en
-                            <strong>Java</strong>, <strong>Visual Basic .NET</strong>, <strong>PHP con CodeIgniter
-                                4</strong>. Aplicaciones de escritorio, web, embebidas y scripts Bash. Arquitecturas
-                            monolíticas o microservicios según tus necesidades.
-                        </p>
-                    </div>
-                    <div class="servicio-card">
-                        <div class="servicio-icon">🤖</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.api.titulo">APIs e Integración con IA</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.api.desc">Desarrollo de APIs RESTful y
-                            integración con servicios de Inteligencia Artificial. Automatización inteligente para tu
-                            negocio.</p>
-                    </div>
-                    <a href="electronica.html" class="servicio-card servicio-card-destacado servicio-card-link">
-                        <div class="servicio-icon">🔌</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.electronica.titulo">Productos Electrónicos</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.electronica.desc">Venta de componentes y
-                            productos electrónicos de calidad.</p>
-                        <span class="servicio-link-arrow" data-i18n="servicios.electronica.cta">Ver catálogo →</span>
-                    </a>
-                    <div class="servicio-card servicio-card-contacto" data-servicio="Desarrollo a Medida">
-                        <div class="servicio-icon">⚙️</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.medida.titulo">Desarrollo a Medida</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.medida.desc">Soluciones personalizadas
-                            adaptadas a las necesidades específicas de tu proyecto.</p>
-                        <span class="servicio-link-arrow" data-i18n="servicios.medida.cta">Contactar →</span>
-                    </div>
-                    <div class="servicio-card servicio-card-contacto" data-servicio="Soporte Técnico">
-                        <div class="servicio-icon">🛠️</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.soporte.titulo">Soporte Técnico</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.soporte.desc">Formateo de equipos,
-                            instalación de software, configuración de impresoras y escáneres.</p>
-                        <span class="servicio-link-arrow" data-i18n="servicios.soporte.cta">Contactar →</span>
-                    </div>
-                    <a href="cursos.html" class="servicio-card servicio-card-link">
-                        <div class="servicio-icon">🎓</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.cursos.titulo">Cursos Online</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.cursos.desc">Accede a nuestros cursos en
-                            Udemy y YouTube para aprender a tu ritmo.</p>
-                        <span class="servicio-link-arrow" data-i18n="servicios.cursos.cta">Ver cursos →</span>
-                    </a>
-                    <div class="servicio-card servicio-card-contacto" data-servicio="Asesorías Personalizadas">
-                        <div class="servicio-icon">📚</div>
-                        <h3 class="servicio-titulo" data-i18n="servicios.asesorias.titulo">Asesorías Personalizadas</h3>
-                        <p class="servicio-descripcion" data-i18n="servicios.asesorias.desc">Asesoría en programación,
-                            matemáticas e inglés. Contáctanos para agendar.</p>
-                        <span class="servicio-link-arrow" data-i18n="servicios.asesorias.cta">Contactar →</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Productos (Catálogo) -->
-        <section id="productos" class="productos">
-            <div class="container">
-                <h2 class="section-title" data-i18n="productos.title">Software como Servicio
-                    (SaaS)</h2>
-                <p class="productos-intro" data-i18n="productos.intro">Explora nuestro catálogo
-                    de software, o conoce
-                    nuestros <a href="#servicios" class="link-inline">Servicios
-                        Profesionales</a> y <a href="electronica.html" class="link-inline">Productos Electronicos</a>.
-                </p>
-
-
-                <!-- Filtros y búsqueda -->
-                <div class="productos-filtros">
-                    <div class="filtro-busqueda">
-                        <input type="text" id="busqueda-producto" class="input-busqueda"
-                            placeholder="Buscar productos..." data-i18n="productos.buscar">
-                    </div>
-
-                    <div class="filtro-categoria">
-                        <label for="filtro-categoria" class="filtro-label"
-                            data-i18n="productos.categoria">Categoría:</label>
-                        <select id="filtro-categoria" class="select-filtro">
-                            <option value="todos" data-i18n="productos.todos">Todos</option>
-                            <option value="Escritorio">Escritorio</option>
-                            <option value="Web">Web</option>
-                            <option value="Android">Android</option>
-                            <option value="Utilidad">Utilidad</option>
-                        </select>
-                    </div>
-
-                    <div class="filtro-tipo">
-                        <label for="filtro-tipo" class="filtro-label" data-i18n="productos.tipo">Tipo:</label>
-                        <select id="filtro-tipo" class="select-filtro">
-                            <option value="todos" data-i18n="productos.todos">Todos</option>
-                            <option value="Gratis" data-i18n="productos.gratis">Gratis</option>
-                            <option value="Pro" data-i18n="productos.pro">Pro</option>
-                        </select>
-                    </div>
-                </div>
-
-                <!-- Grid de productos (generado dinámicamente) -->
-                <div id="productos-grid" class="productos-grid">
-                    <!-- Las tarjetas se generarán aquí con JavaScript -->
-                </div>
-
-                <!-- Mensaje cuando no hay resultados -->
-                <div id="no-resultados" class="no-resultados" style="display: none;">
-                    <p data-i18n="productos.no-resultados">No se encontraron productos que
-                        coincidan con tu búsqueda.
-                    </p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-info">
-                    <p class="footer-copyright" data-i18n="footer.copyright">© 2025 JACC
-                        Software. Todos los derechos
-                        reservados.</p>
-                    <p class="footer-contact" data-i18n="footer.desarrollado">Desarrollado por
-                        Jesús Arturo Cisneros
-                        Cantero </p>
-                </div>
-                <div class="footer-links">
-                    <a href="aviso-privacidad.html" class="footer-link" data-i18n="footer.privacidad">Aviso de
-                        privacidad</a>
-                    <a href="https://portafolio-three-lac.vercel.app/" target="_blank" class="footer-link"
-                        data-i18n="footer.desarrollador">Acerca del
-                        desarrollador</a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Cookie Banner -->
-    <div id="cookie-banner">
-        <div class="cookie-content">
-            <div class="cookie-text">
-                <p>
-                    <span data-i18n="cookies.mensaje">Utilizamos cookies y Google Analytics para
-                        mejorar tu experiencia.
-                        Al continuar navegando, aceptas nuestra</span>
-                    <a href="aviso-privacidad.html" data-i18n="cookies.politica">Política de
-                        Privacidad</a>.
-                </p>
-            </div>
-            <div class="cookie-actions">
-                <button id="cookie-accept" class="cookie-btn cookie-btn-accept"
-                    data-i18n="cookies.aceptar">Aceptar</button>
-                <button id="cookie-reject" class="cookie-btn cookie-btn-reject"
-                    data-i18n="cookies.rechazar">Rechazar</button>
-            </div>
-        </div>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="JACC Software"><span class="brand-mark" aria-hidden="true">J</span>JACC Software</a>
+    <nav class="nav" id="nav" aria-label="Principal"><a href="#productos">Productos</a><a href="#servicios">Servicios</a><a href="#acerca">Acerca de</a><a href="#faq">Preguntas</a><a href="#contacto">Contacto</a></nav>
+    <div class="tools">
+      <div class="lang" role="group" aria-label="Language">
+        <a href="./" hreflang="es" lang="es" aria-current="true">ES</a>
+        <a href="en/" hreflang="en" lang="en" >EN</a>
+      </div>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Cambiar tema">🌙</button>
+      <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Menú" aria-expanded="false" aria-controls="nav">☰</button>
     </div>
+  </div>
+</header>
 
-    <!-- Modal de detalles del producto -->
-    <div id="modal-producto" class="modal">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-close">&times;</button>
-            <div id="modal-body">
-                <!-- Contenido del modal se genera dinámicamente -->
-            </div>
-        </div>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">● Software independiente · México</span>
+    <h1>Software útil, hecho por <em>una sola persona</em> que responde por él.</h1>
+    <p class="lead">JACC Software es la marca bajo la que Jesús Arturo Cisneros Cantero publica sus apps, ofrece desarrollo a medida y da soporte. Todo en un solo lugar, en español e inglés.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#productos">Ver productos</a>
+      <a class="btn btn-ghost" href="#servicios">Contratar un servicio</a>
     </div>
+    <div class="facts"><div class="fact"><b>3 apps publicadas</b><span>Windows y Android</span></div><div class="fact"><b>Java · .NET · PHP</b><span>y APIs con IA</span></div><div class="fact"><b>ES / EN</b><span>atención en dos idiomas</span></div><div class="fact"><b>Contacto directo</b><span>sin intermediarios</span></div></div>
+  </div>
+</section>
 
-    <!-- Modal de registro beta -->
-    <div id="modal-beta" class="modal">
-        <div class="modal-content">
-            <button class="modal-close" id="modal-beta-close">&times;</button>
-            <div id="modal-beta-body">
-                <h2 class="modal-producto-nombre">Registro para Versión Beta</h2>
-                <p class="modal-beta-info">Regístrate para ser parte de los primeros en probar
-                    esta app cuando esté
-                    disponible.</p>
-                <form id="form-beta" class="contacto-form">
-                    <input type="hidden" id="beta-producto-id" value="">
-                    <div class="form-group">
-                        <label for="beta-nombre" class="form-label">Tu nombre</label>
-                        <input type="text" id="beta-nombre" class="form-input" placeholder="Ej: Juan Pérez" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="beta-email-google" class="form-label">Correo de Google
-                            Play</label>
-                        <input type="email" id="beta-email-google" class="form-input" placeholder="tu-cuenta@gmail.com"
-                            required>
-                        <small class="form-help">Usaremos este correo para agregarte como beta
-                            tester en Google
-                            Play</small>
-                    </div>
-                    <div class="form-group">
-                        <label for="beta-email-personal" class="form-label">Email de
-                            contacto</label>
-                        <input type="email" id="beta-email-personal" class="form-input" placeholder="tu@email.com"
-                            required>
-                        <small class="form-help">Te notificaremos cuando la versión beta esté
-                            lista</small>
-                    </div>
-                    <button type="submit" class="btn btn-primary">Registrarme en Beta</button>
-                </form>
-            </div>
-        </div>
+<section id="productos" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><h2>Productos</h2><p>Aplicaciones listas para usar. Todas son gratuitas.</p></div>
+    <div class="grid">
+      <article class="card" id="jaccdocs">
+        <div class="ico" aria-hidden="true">📄</div>
+        <h3>JACCDocs</h3>
+        <div class="tags"><span class="tag free">Gratis</span><span class="tag">Windows</span><span class="tag">Privado: funciona en local</span></div>
+        <p>Censura datos sensibles en tus PDF directamente en tu equipo, sin subir los archivos a internet. Gratis hasta 40 documentos al mes para uso personal.</p>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://apps.microsoft.com/detail/9mz4r44jm54j" target="_blank" rel="noopener">Obtener en Microsoft Store</a></div>
+      </article>
+      <article class="card" id="jaccnotes">
+        <div class="ico" aria-hidden="true">📝</div>
+        <h3>JACC Notes</h3>
+        <div class="tags"><span class="tag free">Gratis</span><span class="tag">Android</span></div>
+        <div class="video"><iframe src="https://www.youtube.com/embed/OWRAga0Hu14" title="JACC Notes" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+        <p>Toma notas rápidas con sincronización en la nube. Organiza tus ideas con etiquetas y búsqueda inteligente.</p>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=cisneros.nota" target="_blank" rel="noopener">Ver en Google Play</a></div>
+      </article>
+      <article class="card" id="memorama">
+        <div class="ico" aria-hidden="true">🧠</div>
+        <h3>Memorama Salud JACC</h3>
+        <div class="tags"><span class="tag free">Gratis</span><span class="tag">Android</span><span class="tag">Offline</span></div>
+        <p>Aprende jugando al clásico memorama, con barajas de letras, palabras y operaciones, dificultad por edades, temporizador opcional y reporte de logros. Funciona sin internet y no recopila datos.</p>
+        <div class="actions"><a class="btn btn-primary btn-sm" href="https://play.google.com/store/apps/details?id=cisneros.memoramasaludjacc" target="_blank" rel="noopener">Ver en Google Play</a></div>
+      </article>
+      <a class="card card-link" href="https://www.youtube.com/@jesusarturocisneroscantero" target="_blank" rel="noopener">
+        <div class="ico" aria-hidden="true">🔌</div><h3>Canal de YouTube</h3><p>Videos y tutoriales de Jesús Arturo Cisneros Cantero sobre software y programación.</p><span class="arrow">Ir al canal →</span>
+      </a>
+      <a class="card card-link" href="cursos.html">
+        <div class="ico" aria-hidden="true">🎓</div><h3>Cursos online</h3><p>Cursos en Udemy y YouTube para aprender a tu ritmo. Empieza con Microsoft Office para principiantes.</p><span class="arrow">Ver cursos →</span>
+      </a>
     </div>
+  </div>
+</section>
 
-    <!-- Modal de contacto -->
-    <div id="modal-contacto" class="modal">
-        <div class="modal-content modal-content-contacto">
-            <button class="modal-close" id="modal-contacto-close">&times;</button>
-            <div id="modal-contacto-body">
-                <h2 class="modal-producto-nombre" id="modal-contacto-titulo">Contáctanos</h2>
-                <p class="modal-contacto-info">Elige tu método de contacto preferido:</p>
-                <div class="contacto-opciones">
-                    <a href="#" id="btn-whatsapp" class="btn-contacto btn-whatsapp" target="_blank">
-                        <span class="contacto-icon">📱</span>
-                        <div class="contacto-texto">
-                            <strong>WhatsApp Business</strong>
-                            <span>Respuesta rápida</span>
-                        </div>
-                    </a>
-                    <a href="mailto:jesus.cisneros@outlook.com" id="btn-email" class="btn-contacto btn-email">
-                        <span class="contacto-icon">📧</span>
-                        <div class="contacto-texto">
-                            <strong>Email</strong>
-                            <span>jesus.cisneros@outlook.com</span>
-                        </div>
-                    </a>
-                    <a href="tel:+525513880510" class="btn-contacto btn-telefono">
-                        <span class="contacto-icon">☎️</span>
-                        <div class="contacto-texto">
-                            <strong>Teléfono</strong>
-                            <span>+52 55 1388 0510</span>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
+<section id="servicios">
+  <div class="wrap">
+    <div class="sec-head"><h2>Servicios</h2><p>Trabajo directamente contigo, de la idea a la entrega.</p></div>
+    <div class="grid"><article class="card"><div class="ico" aria-hidden="true">💻</div><h3>Desarrollo de software a medida</h3><p>Aplicaciones de escritorio, web y embebidas, y scripts Bash. Arquitectura monolítica o microservicios según lo que tu proyecto necesite.</p><div class="tags"><span class="tag">Java</span><span class="tag">VB.NET</span><span class="tag">PHP · CodeIgniter 4</span></div></article><article class="card"><div class="ico" aria-hidden="true">🤖</div><h3>APIs e integración con IA</h3><p>APIs RESTful y automatización inteligente conectando tu negocio con servicios de inteligencia artificial.</p><div class="tags"><span class="tag">REST</span><span class="tag">IA</span><span class="tag">Automatización</span></div></article><article class="card"><div class="ico" aria-hidden="true">🛠️</div><h3>Soporte técnico</h3><p>Formateo de equipos, instalación de software, configuración de impresoras y escáneres.</p><div class="tags"><span class="tag">Windows</span><span class="tag">Redes locales</span></div></article><article class="card"><div class="ico" aria-hidden="true">📚</div><h3>Asesorías personalizadas</h3><p>Clases y asesoría en programación, matemáticas e inglés, a tu ritmo.</p><div class="tags"><span class="tag">Programación</span><span class="tag">Matemáticas</span><span class="tag">Inglés</span></div></article></div>
+    <p style="margin-top:28px"><a class="btn btn-primary" href="https://wa.me/525513880510?text=Hola%2C%20me%20interesa%20un%20servicio%20de%20JACC%20Software." target="_blank" rel="noopener">Cotizar por WhatsApp</a></p>
+  </div>
+</section>
+
+<section id="acerca" class="alt">
+  <div class="wrap about">
+    <div>
+      <div class="sec-head" style="margin-bottom:18px"><h2>Acerca de JACC Software</h2></div>
+      <p><strong>Jesús Arturo Cisneros Cantero</strong> es desarrollador de software en México. JACC Software es su marca personal para unificar sus productos, servicios y cursos bajo un mismo nombre.</p><p>Desarrolla en <strong>Java, Visual Basic .NET y PHP (CodeIgniter 4)</strong>, y construye APIs que integran inteligencia artificial. Publica sus propias apps en Microsoft Store y Google Play, así que conoce el proceso completo: desde el diseño hasta la distribución.</p><p>El sitio está disponible en español e inglés, y atiende clientes en ambos idiomas.</p>
+      <p style="margin-top:20px"><a class="arrow" href="https://www.udemy.com/user/03633d0d-e02c-4e8f-8d5b-ade1d352ca0a/" target="_blank" rel="noopener">Perfil de instructor en Udemy →</a> &nbsp; <a class="arrow" href="https://portafolio-three-lac.vercel.app/" target="_blank" rel="noopener">Ver portafolio del desarrollador →</a></p>
     </div>
+    <div style="display:grid;gap:18px">
+      <div class="card"><h3>Tecnologías</h3><div class="stack"><span class="tag">Java</span><span class="tag">VB.NET</span><span class="tag">PHP</span><span class="tag">CodeIgniter 4</span><span class="tag">REST APIs</span><span class="tag">Microservicios</span><span class="tag">Bash</span><span class="tag">Android</span><span class="tag">Windows</span><span class="tag">IA</span></div></div>
+      <div class="card"><span class="tag">Formación</span><h3>Tesis de licenciatura</h3><p>«Portal Web del Colegio de Ciencia y Tecnología»: sitio responsivo y accesible para la UACM, desarrollado junto con Carlos Alfredo Haro Sario (noviembre de 2023).</p><a class="arrow" href="https://www.repositorioinstitucionaluacm.mx/jspui/handle/123456789/2757" target="_blank" rel="noopener">Ver tesis en el repositorio →</a></div>
+    </div>
+  </div>
+</section>
 
-    <!-- Scripts -->
-    <script src="js/i18n.js"></script>
-    <script src="js/analytics.js"></script>
-    <script src="main.js?v=4"></script>
-    <script>
-        // Inicializar i18n al cargar
-        document.addEventListener('DOMContentLoaded', function () {
-            window.i18n.init();
-        });
-    </script>
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><h2>Preguntas frecuentes</h2></div>
+    <div class="faq"><details><summary>¿Quién está detrás de JACC Software?</summary><p>Jesús Arturo Cisneros Cantero, desarrollador de software independiente en México. JACC Software es la marca bajo la que publica sus aplicaciones y ofrece sus servicios.</p></details><details><summary>¿JACCDocs sube mis PDF a internet?</summary><p>No. JACCDocs censura los datos sensibles de tus PDF directamente en tu equipo con Windows, sin subir los archivos a ningún servidor.</p></details><details><summary>¿Es gratis JACCDocs?</summary><p>Sí, es gratuito para uso personal hasta 40 documentos al mes. Se obtiene en Microsoft Store.</p></details><details><summary>¿Qué tipo de software desarrollas a medida?</summary><p>Aplicaciones de escritorio, web y embebidas en Java, Visual Basic .NET y PHP con CodeIgniter 4, además de APIs RESTful e integraciones con IA.</p></details><details><summary>¿Atiendes en inglés?</summary><p>Sí. Puedes contactarme en español o en inglés y trabajar con clientes de cualquier país.</p></details><details><summary>¿Cómo pido una cotización?</summary><p>Escríbeme por WhatsApp o correo contando brevemente qué necesitas. Respondo directamente, sin intermediarios.</p></details></div>
+  </div>
+</section>
+
+<section id="comentarios" hidden data-lang="es">
+  <div class="wrap">
+    <div class="sec-head"><h2>Comentarios</h2><p>¿Usaste una de mis apps o tomaste un curso? Deja tu opinión; se publica con tu cuenta de GitHub.</p></div>
+    <div id="giscus-box"></div>
+  </div>
+</section>
+
+<section id="contacto" class="alt">
+  <div class="wrap">
+    <div class="sec-head"><h2>Hablemos</h2><p>Cuéntame qué necesitas. Respondo personalmente.</p></div>
+    <div class="contact"><a href="https://wa.me/525513880510?text=Hola%2C%20vi%20JACC%20Software%20y%20me%20gustar%C3%ADa%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener"><span class="ico" aria-hidden="true">📱</span><div><b>WhatsApp</b><span>+52 55 1388 0510</span></div></a><a href="mailto:jesus.cisneros@outlook.com"><span class="ico" aria-hidden="true">📧</span><div><b>Email</b><span>jesus.cisneros@outlook.com</span></div></a><a href="tel:+525513880510"><span class="ico" aria-hidden="true">☎️</span><div><b>Teléfono</b><span>+52 55 1388 0510</span></div></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><p>© 2026 JACC Software. Todos los derechos reservados.</p><p>Desarrollado por Jesús Arturo Cisneros Cantero</p></div>
+    <nav aria-label="Footer">
+      <a href="aviso-privacidad.html">Aviso de privacidad</a>
+      <a href="https://portafolio-three-lac.vercel.app/" target="_blank" rel="noopener">Portfolio</a>
+      <a href="llms.txt">llms.txt</a>
+    </nav>
+  </div>
+</footer>
+
+<div id="cookie-banner" role="dialog" aria-label="Cookies">
+  <div class="cookie-content">
+    <div class="cookie-text"><p>Utilizamos cookies y Google Analytics para mejorar tu experiencia. Al continuar aceptas nuestra <a href="aviso-privacidad.html">Política de Privacidad</a>.</p></div>
+    <div class="cookie-actions">
+      <button id="cookie-accept" class="cookie-btn cookie-btn-accept" type="button">Aceptar</button>
+      <button id="cookie-reject" class="cookie-btn" type="button">Rechazar</button>
+    </div>
+  </div>
+</div>
+
+<script src="assets/site.js"></script>
+<script src="assets/comments.js"></script>
+<script src="js/analytics.js"></script>
 </body>
-
 </html>

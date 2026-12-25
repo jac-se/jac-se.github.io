@@ -1,0 +1,31 @@
+# JACC Software
+
+> JACC Software is the brand of Jesús Arturo Cisneros Cantero, an independent software developer in Mexico. It brings together his apps, custom software development, AI-powered APIs, tech support, and courses. The site is bilingual (Spanish / English).
+> JACC Software es la marca de Jesús Arturo Cisneros Cantero, desarrollador de software independiente en México. Reúne sus apps, desarrollo a medida, APIs con IA, soporte técnico, y cursos. Sitio bilingüe (español / inglés).
+
+## Main pages
+- [Home (Español)](https://jacc-software.com/): productos, servicios, preguntas frecuentes y contacto.
+- [Home (English)](https://jacc-software.com/en/): products, services, FAQ and contact.
+- [Cursos](https://jacc-software.com/cursos.html): cursos en Udemy y YouTube (español).
+- [Aviso de privacidad](https://jacc-software.com/aviso-privacidad.html) · [Privacy policy](https://jacc-software.com/privacy-policy.html)
+
+## Products
+- JACCDocs (Windows, free up to 40 docs/month): redacts sensitive data in PDFs locally, without uploading files. https://apps.microsoft.com/store/detail/9MZ4R44JM54J
+- JACC Notes (Android, free): quick notes with cloud sync, tags and search. https://play.google.com/store/apps/details?id=cisneros.nota
+- Memorama Salud JACC (Android, free, offline): educational memory game with letters, words and operations. https://play.google.com/store/apps/details?id=cisneros.memoramasaludjacc
+
+## About the author
+- Bachelor's thesis (UACM, 2023): Portal Web del Colegio de Ciencia y Tecnología. https://www.repositorioinstitucionaluacm.mx/jspui/handle/123456789/2757
+- Udemy instructor: https://www.udemy.com/user/03633d0d-e02c-4e8f-8d5b-ade1d352ca0a/
+- YouTube: https://www.youtube.com/@jesusarturocisneroscantero
+
+## Services
+- Custom software development: Java, Visual Basic .NET, PHP (CodeIgniter 4); desktop, web, embedded, Bash; monoliths or microservices.
+- RESTful APIs and AI integration / automation.
+- Technical support (Windows, printers, scanners, software installation).
+- Tutoring: programming, mathematics, English.
+
+## Contact
+- WhatsApp / phone: +52 55 1388 0510
+- Email: jesus.cisneros@outlook.com
+- Languages: Spanish, English
